@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MatchaBliss</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A concept website for a matcha and coffee bar, with a menu, cart and order form.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="head" class="at-top">
+  <a class="brand" href="#top" aria-label="MatchaBliss, back to top"><span class="logo" aria-hidden="true"><svg class="emblem" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="32" cy="32" r="26.5" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray=".1 3.6" stroke-linecap="round"/><path d="M32 13.5 a18.5 18.5 0 0 0 0 37 Z" fill="#8fbf3f"/><path d="M32 13.5 a18.5 18.5 0 0 1 0 37 Z" fill="#7a4420"/><circle cx="32" cy="32" r="18.5" fill="none" stroke="#fff3cf" stroke-width="2.4"/><path d="M32 45 C21 37 20 29 26 26 C29.5 24.5 31.5 26.5 32 29 C32.5 26.5 34.5 24.5 38 26 C44 29 43 37 32 45 Z" fill="#fff3cf"/></svg><span class="word">Matcha Bliss</span></span></a>
+  <nav id="nav" aria-label="Main">
+    <a href="#menu">Menu</a>
+    <a href="#build">Build a cup</a>
+    <a href="#how">How it's made</a>
+    <a href="#news">News</a>
+  </nav>
+  <button class="cart-open" id="cartOpen" type="button">Cart <span id="cartCount">0</span></button>
+</header>
+
+<main id="top">
+  <section class="hero" id="hero">
+    <h1><span class="say tea-side">Half matcha,</span> <span class="say coffee-side">half coffee</span></h1>
+    <div class="stage">
+      <div class="photo-tall"><img src="images/hero-jar.webp" width="1000" height="1300" alt="Whipped matcha being spooned over a glass of cold milk"></div>
+      <div class="cup" id="cup">
+        <div class="saucer"></div>
+        <img class="half left" src="images/cup.webp" width="900" height="900" alt="One cup seen from above, the left half bright green matcha and the right half coffee with latte art">
+        <img class="half right" src="images/cup.webp" width="900" height="900" alt="" aria-hidden="true">
+      </div>
+    </div>
+    <svg class="shade" viewBox="0 0 1400 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g class="sway one"><path d="M0 0 C97 -23 226 -19 323 0 C226 19 97 23 0 0" transform="translate(1429 -32) rotate(93)"/><path d="M0 0 C97 -23 226 -19 323 0 C226 19 97 23 0 0" transform="translate(1429 -32) rotate(212)"/><path d="M0 0 C114 -27 267 -23 381 0 C267 23 114 27 0 0" transform="translate(1377 -5) rotate(98)"/><path d="M0 0 C114 -27 267 -23 381 0 C267 23 114 27 0 0" transform="translate(1377 -5) rotate(211)"/><path d="M0 0 C128 -30 298 -26 426 0 C298 26 128 30 0 0" transform="translate(1323 19) rotate(102)"/><path d="M0 0 C128 -30 298 -26 426 0 C298 26 128 30 0 0" transform="translate(1323 19) rotate(211)"/><path d="M0 0 C137 -32 319 -27 456 0 C319 27 137 32 0 0" transform="translate(1269 41) rotate(107)"/><path d="M0 0 C137 -32 319 -27 456 0 C319 27 137 32 0 0" transform="translate(1269 41) rotate(210)"/><path d="M0 0 C141 -33 329 -28 470 0 C329 28 141 33 0 0" transform="translate(1214 62) rotate(112)"/><path d="M0 0 C141 -33 329 -28 470 0 C329 28 141 33 0 0" transform="translate(1214 62) rotate(210)"/><path d="M0 0 C140 -33 327 -28 467 0 C327 28 140 33 0 0" transform="translate(1158 80) rotate(117)"/><path d="M0 0 C140 -33 327 -28 467 0 C327 28 140 33 0 0" transform="translate(1158 80) rotate(209)"/><path d="M0 0 C134 -31 314 -27 448 0 C314 27 134 31 0 0" transform="translate(1102 96) rotate(121)"/><path d="M0 0 C134 -31 314 -27 448 0 C314 27 134 31 0 0" transform="translate(1102 96) rotate(209)"/><path d="M0 0 C124 -29 289 -25 413 0 C289 25 124 29 0 0" transform="translate(1045 111) rotate(126)"/><path d="M0 0 C124 -29 289 -25 413 0 C289 25 124 29 0 0" transform="translate(1045 111) rotate(208)"/><path d="M0 0 C109 -25 254 -22 363 0 C254 22 109 25 0 0" transform="translate(987 123) rotate(131)"/><path d="M0 0 C109 -25 254 -22 363 0 C254 22 109 25 0 0" transform="translate(987 123) rotate(208)"/><path d="M0 0 C90 -21 210 -18 300 0 C210 18 90 21 0 0" transform="translate(928 133) rotate(136)"/><path d="M0 0 C90 -21 210 -18 300 0 C210 18 90 21 0 0" transform="translate(928 133) rotate(207)"/><path d="M0 0 C68 -16 159 -14 227 0 C159 14 68 16 0 0" transform="translate(869 140) rotate(140)"/><path d="M0 0 C68 -16 159 -14 227 0 C159 14 68 16 0 0" transform="translate(869 140) rotate(207)"/><path d="M0 0 C44 -10 102 -9 146 0 C102 9 44 10 0 0" transform="translate(809 146) rotate(145)"/><path d="M0 0 C44 -10 102 -9 146 0 C102 9 44 10 0 0" transform="translate(809 146) rotate(206)"/><path d="M0 0 C18 -4 41 -4 59 0 C41 4 18 4 0 0" transform="translate(749 149) rotate(150)"/><path d="M0 0 C18 -4 41 -4 59 0 C41 4 18 4 0 0" transform="translate(749 149) rotate(206)"/></g>
+      <g class="sway two"><path d="M0 0 C79 -18 184 -16 263 0 C184 16 79 18 0 0" transform="translate(-30 823) rotate(-109)"/><path d="M0 0 C79 -18 184 -16 263 0 C184 16 79 18 0 0" transform="translate(-30 823) rotate(10)"/><path d="M0 0 C93 -22 218 -19 311 0 C218 19 93 22 0 0" transform="translate(2 787) rotate(-104)"/><path d="M0 0 C93 -22 218 -19 311 0 C218 19 93 22 0 0" transform="translate(2 787) rotate(9)"/><path d="M0 0 C104 -24 243 -21 348 0 C243 21 104 24 0 0" transform="translate(34 752) rotate(-100)"/><path d="M0 0 C104 -24 243 -21 348 0 C243 21 104 24 0 0" transform="translate(34 752) rotate(9)"/><path d="M0 0 C112 -26 261 -22 372 0 C261 22 112 26 0 0" transform="translate(68 719) rotate(-95)"/><path d="M0 0 C112 -26 261 -22 372 0 C261 22 112 26 0 0" transform="translate(68 719) rotate(8)"/><path d="M0 0 C115 -27 269 -23 384 0 C269 23 115 27 0 0" transform="translate(104 687) rotate(-90)"/><path d="M0 0 C115 -27 269 -23 384 0 C269 23 115 27 0 0" transform="translate(104 687) rotate(8)"/><path d="M0 0 C114 -27 267 -23 381 0 C267 23 114 27 0 0" transform="translate(140 656) rotate(-85)"/><path d="M0 0 C114 -27 267 -23 381 0 C267 23 114 27 0 0" transform="translate(140 656) rotate(7)"/><path d="M0 0 C110 -26 256 -22 366 0 C256 22 110 26 0 0" transform="translate(178 626) rotate(-81)"/><path d="M0 0 C110 -26 256 -22 366 0 C256 22 110 26 0 0" transform="translate(178 626) rotate(7)"/><path d="M0 0 C101 -24 236 -20 337 0 C236 20 101 24 0 0" transform="translate(217 598) rotate(-76)"/><path d="M0 0 C101 -24 236 -20 337 0 C236 20 101 24 0 0" transform="translate(217 598) rotate(6)"/><path d="M0 0 C89 -21 207 -18 296 0 C207 18 89 21 0 0" transform="translate(257 571) rotate(-71)"/><path d="M0 0 C89 -21 207 -18 296 0 C207 18 89 21 0 0" transform="translate(257 571) rotate(6)"/><path d="M0 0 C74 -17 172 -15 245 0 C172 15 74 17 0 0" transform="translate(299 546) rotate(-66)"/><path d="M0 0 C74 -17 172 -15 245 0 C172 15 74 17 0 0" transform="translate(299 546) rotate(5)"/><path d="M0 0 C56 -13 130 -11 185 0 C130 11 56 13 0 0" transform="translate(341 522) rotate(-62)"/><path d="M0 0 C56 -13 130 -11 185 0 C130 11 56 13 0 0" transform="translate(341 522) rotate(5)"/><path d="M0 0 C36 -8 83 -7 119 0 C83 7 36 8 0 0" transform="translate(384 499) rotate(-57)"/><path d="M0 0 C36 -8 83 -7 119 0 C83 7 36 8 0 0" transform="translate(384 499) rotate(4)"/><path d="M0 0 C14 -3 34 -3 48 0 C34 3 14 3 0 0" transform="translate(429 478) rotate(-52)"/><path d="M0 0 C14 -3 34 -3 48 0 C34 3 14 3 0 0" transform="translate(429 478) rotate(4)"/></g>
+    </svg>
+    <div class="hero-text">
+      <p>Stone-ground matcha on one side of the bar, espresso and warm caramel on the other. Pick your side, or have both in one glass.</p>
+      <div class="hero-links"><a class="button" href="#menu">See the menu</a><a class="button light" href="#build">Build your own cup</a></div>
+    </div>
+  </section>
+
+  <section class="signature" id="signature" aria-roledescription="carousel" aria-label="Signature drinks">
+    <h2>Six we are proud of</h2>
+    <ul class="slides" id="slides" tabindex="0" aria-label="Signature drinks, scroll sideways"></ul>
+    <div class="slide-bar">
+      <button type="button" id="slideBack" aria-label="Previous drink">&larr;</button>
+      <div class="slide-text" id="slideText"></div>
+      <button type="button" id="slideNext" aria-label="Next drink">&rarr;</button>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <h2>The menu</h2>
+    <div class="tabs" id="tabs" role="group" aria-label="Menu sections"></div>
+    <div id="panel"></div>
+    <p class="note">Sample menu and prices, in Pakistani rupees.</p>
+  </section>
+
+  <section class="build" id="build">
+    <div class="glow" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="glass-side">
+      <svg id="glass" viewBox="0 0 320 440" role="img" aria-label="Your cup, filling up with what you choose">
+        <defs>
+          <clipPath id="inside"><path d="M62 70 L258 70 L236 396 Q234 412 218 412 L102 412 Q86 412 84 396 Z"/></clipPath>
+          <filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="0 7"/></filter>
+          <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".16" stop-color="#fff" stop-opacity=".08"/><stop offset=".8" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#20140e" stop-opacity=".18"/></linearGradient>
+        </defs>
+        <ellipse cx="160" cy="418" rx="96" ry="10" fill="#20140e" opacity=".16"/>
+        <path id="handle" d="M250 150 q58 0 52 66 q-6 70 -66 72" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round" opacity=".75"/>
+        <path d="M62 70 L258 70 L236 396 Q234 412 218 412 L102 412 Q86 412 84 396 Z" fill="#fff" opacity=".45"/>
+        <rect id="stream" x="153" y="0" width="14" height="412" rx="7"/>
+        <g clip-path="url(#inside)">
+          <g id="layers" filter="url(#soft)"></g>
+          <g id="syrup"><path pathLength="1" d="M74 78 C104 120 70 170 96 220 S80 320 106 404"/><path pathLength="1" d="M250 78 C220 130 254 180 226 236 S240 330 214 404"/><path pathLength="1" d="M160 74 C132 130 190 190 160 250 S176 340 158 404"/></g>
+          <g id="bits"></g>
+          <g id="ice"></g>
+          <path d="M62 70 L258 70 L236 396 Q234 412 218 412 L102 412 Q86 412 84 396 Z" fill="url(#shine)"/>
+        </g>
+        <path d="M62 70 L258 70 L236 396 Q234 412 218 412 L102 412 Q86 412 84 396 Z" fill="none" stroke="#fff" stroke-width="4"/>
+        <g id="steam" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M120 56 q-14 -14 0 -26 t0 -26"/><path d="M160 56 q-14 -14 0 -26 t0 -26"/><path d="M200 56 q-14 -14 0 -26 t0 -26"/></g>
+      </svg>
+    </div>
+    <form id="buildForm">
+      <h2>Build your own cup</h2>
+      <fieldset><legend>Temperature</legend><div class="pills">
+        <label><input type="radio" name="temp" value="iced" checked><span>Iced</span></label>
+        <label><input type="radio" name="temp" value="hot"><span>Hot</span></label></div></fieldset>
+      <fieldset><legend>Base</legend><div class="pills">
+        <label><input type="radio" name="base" value="matcha" checked><span>Matcha</span></label>
+        <label><input type="radio" name="base" value="espresso"><span>Espresso</span></label>
+        <label><input type="radio" name="base" value="half"><span>Half and half +Rs 150</span></label></div></fieldset>
+      <fieldset><legend>Milk</legend><div class="pills">
+        <label><input type="radio" name="milk" value="fresh" checked><span>Fresh</span></label>
+        <label><input type="radio" name="milk" value="oat"><span>Oat +Rs 100</span></label>
+        <label><input type="radio" name="milk" value="coconut"><span>Coconut +Rs 100</span></label>
+        <label><input type="radio" name="milk" value="none"><span>No milk</span></label></div></fieldset>
+      <fieldset><legend>Flavour +Rs 150</legend><div class="pills">
+        <label><input type="radio" name="flavour" value="plain" checked><span>None</span></label>
+        <label><input type="radio" name="flavour" value="caramel"><span>Caramel</span></label>
+        <label><input type="radio" name="flavour" value="vanilla"><span>Vanilla</span></label>
+        <label><input type="radio" name="flavour" value="hazelnut"><span>Hazelnut</span></label>
+        <label><input type="radio" name="flavour" value="pistachio"><span>Pistachio</span></label>
+        <label><input type="radio" name="flavour" value="rose"><span>Rose</span></label></div></fieldset>
+      <fieldset><legend>Extras</legend><div class="pills">
+        <label><input type="checkbox" name="extra" value="strawberry"><span>Strawberry +Rs 200</span></label>
+        <label><input type="checkbox" name="extra" value="boba"><span>Boba +Rs 200</span></label>
+        <label><input type="checkbox" name="extra" value="foam"><span>Vanilla foam +Rs 150</span></label></div></fieldset>
+      <div class="build-end"><p aria-live="polite"><b id="buildName"></b><span id="buildPrice"></span></p><button class="button" type="submit">Add to cart</button></div>
+    </form>
+  </section>
+
+  <section class="how" id="how">
+    <h2>How we make a cup</h2>
+    <div class="story">
+      <div class="scene-side">
+        <svg id="scene" data-step="0" viewBox="0 0 480 480" role="img" aria-label="A drawing of matcha being sifted, whisked and poured over milk">
+          <defs>
+            <clipPath id="glassIn"><path d="M214 312 L344 312 L332 446 Q331 454 322 454 L236 454 Q227 454 226 446 Z"/></clipPath>
+          </defs>
+          <circle class="disc" cx="240" cy="240" r="228"/>
+          <g class="glass2">
+            <path d="M214 312 L344 312 L332 446 Q331 454 322 454 L236 454 Q227 454 226 446 Z" fill="#fff" opacity=".4"/>
+            <g clip-path="url(#glassIn)"><rect x="200" y="388" width="160" height="70" fill="#fffaf0"/><rect class="green" x="200" y="330" width="160" height="60" fill="#7fa83a"/></g>
+            <path d="M214 312 L344 312 L332 446 Q331 454 322 454 L236 454 Q227 454 226 446 Z" fill="none" stroke="#fff" stroke-width="5"/>
+          </g>
+          <rect class="fall" x="268" y="246" width="12" height="146" rx="6" fill="#7fa83a"/>
+          <g class="bowl">
+            <ellipse cx="240" cy="280" rx="120" ry="22" fill="#5b3420"/>
+            <ellipse class="tea" cx="240" cy="284" rx="106" ry="16" fill="#8fbf3f"/>
+            <g class="foam" id="foam"></g>
+            <path class="heap" d="M168 292 Q206 280 240 240 Q274 280 312 292 Q240 304 168 292 Z" fill="#7fa83a"/>
+            <g class="whisk">
+              <path d="M226 200 L254 200 L268 284 Q240 294 212 284 Z" fill="#e8cf9a"/>
+              <path d="M231 204 L222 284 M240 204 L240 287 M249 204 L258 284" stroke="#b98f45" stroke-width="2.5" fill="none"/>
+              <rect x="224" y="92" width="32" height="112" rx="9" fill="#d9b66f"/><rect x="224" y="188" width="32" height="9" fill="#3b2417"/>
+            </g>
+            <path d="M120 280 A120 22 0 0 0 360 280 C358 350 318 396 284 400 L282 412 L198 412 L196 400 C162 396 122 350 120 280 Z" fill="#b98058"/>
+            <path class="gold-lines" d="M150 296 L172 330 L160 356 M172 330 L206 344 L214 380 M206 344 L236 330 M330 298 L304 336 L316 356 M304 336 L276 350 L270 392" fill="none" stroke="#f3e3c6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" pathLength="1"/>
+          </g>
+          <g id="powder"></g>
+          <g class="sieve">
+            <path d="M176 128 Q240 190 304 128 Z" fill="#f4e7c8"/>
+            <path d="M188 130 Q240 172 292 130 Z" fill="#7fa83a"/>
+            <path d="M168 126 L420 126" stroke="#3b2417" stroke-width="10" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </div>
+      <ol id="steps">
+        <li><h3>Sift the powder</h3><p>Fine powder means no lumps, so the tea turns out smooth instead of grainy.</p><img src="images/step-sift.webp" width="720" height="600" loading="lazy" alt="Matcha powder in bowls with a bamboo whisk"></li>
+        <li><h3>Whisk until it foams</h3><p>Hot water, just below boiling, and quick zigzag strokes with a bamboo whisk.</p><img src="images/step-whisk.webp" width="720" height="600" loading="lazy" alt="Hands whisking matcha in a bowl"></li>
+        <li><h3>Pour over milk</h3><p>Slowly, so the green settles in layers. Stir it yourself, or don't.</p><img src="images/step-pour.webp" width="720" height="600" loading="lazy" alt="Matcha being poured over milk in a tall glass"></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="news" id="news">
+    <div>
+      <h2>Hear about new drinks first</h2>
+      <p>One short email when the menu changes.</p>
+    </div>
+    <form id="newsForm" novalidate>
+      <label for="newsEmail">Email address</label>
+      <div class="row"><input id="newsEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com"><button class="button" type="submit">Subscribe</button></div>
+      <p class="msg" id="newsMsg" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p class="brand"><span class="sr">MatchaBliss</span><span class="logo" aria-hidden="true"><svg class="emblem" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="32" cy="32" r="26.5" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray=".1 3.6" stroke-linecap="round"/><path d="M32 13.5 a18.5 18.5 0 0 0 0 37 Z" fill="#8fbf3f"/><path d="M32 13.5 a18.5 18.5 0 0 1 0 37 Z" fill="#7a4420"/><circle cx="32" cy="32" r="18.5" fill="none" stroke="#fff3cf" stroke-width="2.4"/><path d="M32 45 C21 37 20 29 26 26 C29.5 24.5 31.5 26.5 32 29 C32.5 26.5 34.5 24.5 38 26 C44 29 43 37 32 45 Z" fill="#fff3cf"/></svg><span class="word">Matcha Bliss</span></span></p>
+  <p>A concept project, designed and built by Alesha Mannan. It is not a real shop, so no orders or emails are sent.</p>
+  <p><a href="https://github.com/alesha1113">github.com/alesha1113</a></p>
+</footer>
+
+<dialog id="cart" aria-labelledby="cartTitle">
+  <div class="cart-top"><h2 id="cartTitle">Your cart</h2><button type="button" id="cartClose">Close</button></div>
+  <div id="cartBody"></div>
+  <form id="orderForm" novalidate>
+    <h3>Order details</h3>
+    <label for="name">Name</label>
+    <input id="name" name="name" autocomplete="name">
+    <p class="msg" id="nameMsg"></p>
+    <label for="phone">Mobile number</label>
+    <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="03XXXXXXXXX">
+    <p class="msg" id="phoneMsg"></p>
+    <label for="when">Pick-up time</label>
+    <select id="when" name="when"><option>As soon as possible</option><option>In 30 minutes</option><option>In 1 hour</option></select>
+    <button class="button" type="submit">Place demo order</button>
+  </form>
+</dialog>
+<div id="toast" role="status"></div>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
